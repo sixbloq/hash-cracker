@@ -27,9 +27,9 @@ secret
 passw0rd
 p@ssword
 contraseña
-españa
-madrid
-barcelona
+seguridad
+estrella
+gandalf
 hola123
 navidad2025
 verano2026
